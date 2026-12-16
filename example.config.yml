@@ -28,8 +28,8 @@ monitoring_ping_hosts:  # [URL];[HUMAN_READABLE_NAME]
 # for spotting undersea-cable/transcontinental issues that a local/anycast
 # target wouldn't show. [HOSTNAME];[HUMAN_READABLE_NAME]
 monitoring_transpacific_hosts:
-  - speedtest.fremont.linode.com;Fremont, CA (US West)
-  - speedtest.newark.linode.com;Newark, NJ (US East)
+  - sjo-ca-us-ping.vultr.com;Silicon Valley, CA (US West)
+  - nj-us-ping.vultr.com;Piscataway, NJ (US East)
   - tor-ca-ping.vultr.com;Toronto, ON (Canada)
 
 # Prometheus configuration.
